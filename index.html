@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flag Guesser</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game">
+    <h1>Flag Guesser</h1>
+
+    <div class="stats">
+      <span id="progress">1 / 197</span>
+      <span id="score">Score: 0</span>
+      <span id="streak">Streak: 0</span>
+    </div>
+
+    <div class="flag-box">
+      <img id="flag" src="" alt="Flag to guess">
+    </div>
+
+    <div id="options" class="options"></div>
+
+    <p id="message"></p>
+    <button id="nextBtn" class="next" hidden>Next flag →</button>
+
+    <div id="endScreen" class="end" hidden>
+      <h2>Finished!</h2>
+      <p id="finalScore"></p>
+      <button id="restartBtn" class="next">Play again</button>
+    </div>
+  </main>
+
+  <script src="countries.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

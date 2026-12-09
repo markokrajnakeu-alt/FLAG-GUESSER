@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1d3557;
+  font-family: Arial, sans-serif;
+  color: #1d3557;
+}
+
+.game {
+  background: white;
+  width: 90%;
+  max-width: 520px;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.flag-box {
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#flag {
+  max-height: 200px;
+  max-width: 100%;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.options button {
+  padding: 14px 10px;
+  font-size: 16px;
+  border: 2px solid #1d3557;
+  border-radius: 8px;
+  background: #f1faee;
+  cursor: pointer;
+}
+
+.options button:hover:not(:disabled) {
+  background: #a8dadc;
+}
+
+.options button.correct {
+  background: #2a9d8f;
+  border-color: #2a9d8f;
+  color: white;
+}
+
+.options button.wrong {
+  background: #e63946;
+  border-color: #e63946;
+  color: white;
+}
+
+#message {
+  min-height: 24px;
+  font-weight: bold;
+}
+
+.next {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #1d3557;
+  color: white;
+  cursor: pointer;
+}
