@@ -9,6 +9,10 @@ const endScreen = document.getElementById("endScreen");
 const finalScore = document.getElementById("finalScore");
 const restartBtn = document.getElementById("restartBtn");
 
+const modeButtons = document.querySelectorAll(".mode");
+const pools = { countries, subdivisions };
+
+let pool = countries;
 let order = [];
 let current = 0;
 let score = 0;
@@ -24,7 +28,7 @@ function shuffle(list) {
 }
 
 function startGame() {
-  order = shuffle(countries);
+  order = shuffle(pool);
   current = 0;
   score = 0;
   streak = 0;
@@ -40,7 +44,7 @@ function showQuestion() {
   message.textContent = "";
   nextBtn.hidden = true;
 
-  const wrong = shuffle(countries.filter(c => c[1] !== name)).slice(0, 3);
+  const wrong = shuffle(pool.filter(c => c[1] !== name)).slice(0, 3);
   const choices = shuffle([name, ...wrong.map(c => c[1])]);
 
   optionsBox.innerHTML = "";
@@ -96,5 +100,13 @@ nextBtn.addEventListener("click", () => {
 });
 
 restartBtn.addEventListener("click", startGame);
+
+modeButtons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    modeButtons.forEach(b => b.classList.toggle("active", b === btn));
+    pool = pools[btn.dataset.mode];
+    startGame();
+  });
+});
 
 startGame();

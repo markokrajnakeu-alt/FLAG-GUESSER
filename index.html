@@ -10,8 +10,13 @@
   <main class="game">
     <h1>Flag Guesser</h1>
 
+    <div class="modes" role="group" aria-label="Game mode">
+      <button class="mode active" data-mode="countries" type="button">Countries</button>
+      <button class="mode" data-mode="subdivisions" type="button">Subdivisions</button>
+    </div>
+
     <div class="stats">
-      <span id="progress">1 / 197</span>
+      <span id="progress"></span>
       <span id="score">Score: 0</span>
       <span id="streak">Streak: 0</span>
     </div>
@@ -33,6 +38,7 @@
   </main>
 
   <script src="countries.js"></script>
+  <script src="subdivisions.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

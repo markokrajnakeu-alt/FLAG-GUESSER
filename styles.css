@@ -90,3 +90,25 @@ h1 {
   color: white;
   cursor: pointer;
 }
+
+.modes {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.mode {
+  padding: 8px 16px;
+  font-size: 15px;
+  border: 2px solid #1d3557;
+  border-radius: 20px;
+  background: white;
+  color: #1d3557;
+  cursor: pointer;
+}
+
+.mode.active {
+  background: #1d3557;
+  color: white;
+}
